@@ -70,6 +70,7 @@ def display_message(msg):
 
 def main():
     st.title("💬 Conversation Viewer")
+    st.write("XSRF:", st.get_option("server.enableXsrfProtection"))
 
     # File uploader
     json_file = st.file_uploader("Upload JSON file", type="json")
